@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Yigit Elektrotechnik – Meisterbetrieb für Elektriker und Elektroinstallationen in München-Schwanthalerhöhe. Reparaturen, Beleuchtung, Steckdosen, Schalter und Sanierung.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0d1522">
+<link rel="canonical" href="https://www.yigit-elektrotechnik.de/">
+<title>Yigit Elektrotechnik | Elektriker München</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f5f7;color:#101827;font-family:"DM Sans",sans-serif}a{text-decoration:none;color:inherit}
+.site-header{height:76px;background:#fff;display:flex;align-items:center;padding:0 clamp(20px,5vw,72px);gap:30px;border-bottom:1px solid #e6e9ee;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}.brand-mark{width:37px;height:37px;display:grid;place-items:center;background:#ffcf00;color:#101827;font:700 18px "Space Grotesk";border-radius:8px;transform:skew(-8deg)}.brand strong{display:block;font:700 15px "Space Grotesk";letter-spacing:.12em}.brand small{display:block;color:#7b8490;font-size:8px;letter-spacing:.18em;margin-top:2px}
+nav{display:flex;gap:25px;font-size:13px;font-weight:700;color:#626b78}nav a:hover{color:#111827}.actions{display:flex;align-items:center;gap:8px}.lang{border:1px solid #dfe3e8;background:#fff;border-radius:20px;padding:7px 12px;font-size:11px;font-weight:800;cursor:pointer}.call{background:#101827;color:#fff;border-radius:7px;padding:11px 16px;font-size:12px;font-weight:800}.menu{display:none;border:0;background:none;font-size:24px}
+.hero{min-height:640px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:65px clamp(20px,8vw,120px);background:linear-gradient(115deg,#fafbfc,#edf0f4);overflow:hidden}.hero-copy{max-width:650px}.eyebrow{display:flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.15em;font-size:10px;font-weight:800;color:#737c88}.eyebrow i{width:25px;height:2px;background:#ffcf00;display:block}.hero h1,.section h2,.dark h2,.location h2,.cta h2{font-family:"Space Grotesk";font-size:clamp(44px,5vw,72px);line-height:.98;letter-spacing:-.05em;margin:20px 0}.hero h1 em,.section h2 em,.dark h2 em,.cta h2 em{font-style:normal;color:#c99b00}.hero p{max-width:590px;color:#626c79;font-size:16px;line-height:1.75}.buttons{display:flex;gap:10px;margin:28px 0}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:7px;padding:14px 20px;font-size:12px;font-weight:800;transition:.2s}.primary{background:#ffcf00}.primary:hover,.whatsapp:hover{transform:translateY(-2px)}.whatsapp{background:#0c9c67;color:#fff}.trust{display:flex;gap:22px;flex-wrap:wrap;font-size:11px;font-weight:700;color:#737c88}.trust b{color:#0c9c67;margin-right:5px}
+.visual{height:500px;display:grid;place-items:center;position:relative}.glow{position:absolute;width:380px;height:380px;background:#ffcf00;border-radius:50%;filter:blur(70px);opacity:.18}.bolt{position:absolute;font:230px "Space Grotesk";color:#ffcf00;opacity:.25;transform:rotate(-12deg)}.panel{width:295px;height:385px;background:#111a29;border:8px solid #283345;border-radius:15px;box-shadow:0 30px 60px #11182730;transform:rotate(5deg);padding:21px;color:#fff;position:relative;z-index:2}.paneltop,.panelbottom{display:flex;justify-content:space-between;font-size:9px;letter-spacing:.2em}.dot{width:7px;height:7px;background:#39d98a;border-radius:50%;box-shadow:0 0 14px #39d98a}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:44px 0}.grid i{height:52px;border-radius:5px;background:linear-gradient(145deg,#3b485c,#1d2737);border:1px solid #46566b;box-shadow:inset 0 0 0 4px #151d2a}.panelbottom{border-top:1px solid #394354;padding-top:15px;color:#8e99a8}.panelbottom strong{color:#ffcf00;font-size:15px}.tag{position:absolute;background:#fff;border:1px solid #e2e5ea;border-radius:9px;padding:11px 14px;font-size:10px;font-weight:800;box-shadow:0 15px 35px #10182715;z-index:4}.tag.one{top:105px;left:5%}.tag.two{right:2%;bottom:90px}
+.stats{background:#111a29;color:#fff;display:grid;grid-template-columns:repeat(4,1fr);padding:27px clamp(20px,8vw,120px);gap:18px}.stats div{display:flex;align-items:center;gap:13px;border-right:1px solid #fff2}.stats div:last-child{border:0}.stats strong{color:#ffcf00;font:700 22px "Space Grotesk"}.stats span{font-size:11px;color:#adb5c1;font-weight:700}
+.section{padding:105px clamp(20px,8vw,120px)}.heading{display:flex;justify-content:space-between;align-items:end;gap:50px;margin-bottom:44px}.heading h2{font-size:52px;margin:18px 0 0}.heading>p{max-width:410px;color:#727b87;font-size:13px;line-height:1.75}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid #e5e8ec;border-radius:10px;padding:27px;min-height:255px;position:relative;transition:.25s}.card:hover{transform:translateY(-5px);box-shadow:0 20px 45px #10182712}.card.featured{background:#ffcf00;border-color:#ffcf00}.num{position:absolute;right:22px;top:20px;font:700 11px "Space Grotesk";color:#858d98}.featured .num{color:#7a6500}.icon{font-size:31px;margin-bottom:27px}.card h3{font:700 21px "Space Grotesk";margin:0 0 9px}.card p{font-size:12px;line-height:1.65;color:#727b87}.featured p{color:#514800}.card a{font-size:11px;font-weight:800}
+.split{display:grid;grid-template-columns:1fr 1fr}.dark{background:#111a29;color:#fff;padding:90px clamp(30px,8vw,120px)}.dark h2,.location h2{font-size:48px}.dark p{color:#aeb6c2;line-height:1.8;font-size:13px;max-width:490px}.checks{display:grid;gap:15px;margin-top:28px;color:#dce1e7;font-size:12px;font-weight:700}.checks b{color:#ffcf00}.location{background:#e9edf1;padding:90px clamp(30px,8vw,120px);overflow:hidden}.location p{color:#68717e;font-size:13px;line-height:1.7}.maplink{font-size:11px;font-weight:800;border-bottom:1px solid #101827}.map{height:155px;margin-top:35px;border-radius:9px;background:#dce2e7;position:relative;overflow:hidden}.road{height:11px;background:#f9fafb;position:absolute;width:130%}.r1{top:42px;left:-15%;transform:rotate(-25deg)}.r2{top:105px;left:-10%;transform:rotate(35deg)}.r3{top:78px;left:-20%;transform:rotate(-55deg)}.pin{position:absolute;z-index:2;left:48%;top:46%;font-size:34px;color:#d09f00}
+.reviews{background:#f8f9fa}.reviewhead{display:flex;justify-content:space-between;align-items:end}.reviewhead h2{font-size:52px}.google{font-size:12px;font-weight:800;border-bottom:1px solid}.review{max-width:700px;margin:auto;background:#fff;border:1px solid #e4e7eb;border-radius:12px;padding:38px;text-align:center;box-shadow:0 20px 50px #1018270b}.stars{color:#f1bb00;letter-spacing:5px;font-size:20px}.review h3{font:700 27px "Space Grotesk";margin:12px}.review p{color:#727b87;font-size:13px;line-height:1.7;max-width:480px;margin:0 auto 22px}
+.cta{background:#ffcf00;padding:75px clamp(20px,8vw,120px);display:flex;align-items:center;justify-content:space-between;gap:35px}.cta h2{font-size:52px;margin:17px 0 10px}.cta p{font-size:13px;color:#4f4700}.cta .primary{background:#101827;color:#fff}.ctaactions{display:flex;gap:10px;flex-wrap:wrap}footer{background:#0b111c;color:#8e98a7;padding:35px clamp(20px,8vw,120px);display:flex;align-items:center;gap:25px;font-size:10px}footer p{margin:auto}
+
+.rating-summary{display:flex;align-items:center;gap:18px;max-width:700px;margin:0 auto 30px;padding:18px 22px;background:#111a29;color:#fff;border-radius:10px}.rating-number{color:#ffcf00;letter-spacing:3px;font-size:18px}.rating-summary strong,.rating-summary span{display:block}.rating-summary strong{font-size:13px}.rating-summary span{font-size:10px;color:#9da7b4;margin-top:3px}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.review-card{background:#fff;border:1px solid #e3e6eb;border-radius:11px;padding:23px;min-height:260px;box-shadow:0 8px 25px #10182708;transition:.2s}.review-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #10182712}.review-card-top{display:flex;align-items:center;gap:10px}.review-card-top .avatar{width:38px;height:38px;border-radius:50%;background:#e9edf1;display:grid;place-items:center;font-size:11px;font-weight:800;color:#45505e}.review-card-top strong,.review-card-top span{display:block}.review-card-top strong{font-size:12px}.review-card-top span{font-size:9px;color:#8a929d;margin-top:3px}.review-card-top>b{margin-left:auto;font:700 18px Arial;color:#4285f4}.review-card .stars{font-size:13px;letter-spacing:2px;margin:17px 0 10px}.review-card p{font-size:12px;line-height:1.7;color:#5f6874;margin:0}.review-card small{display:block;margin-top:17px;color:#a0a7b0;font-size:9px}.review-more{text-align:center;margin-top:30px}.map{padding:0!important;background:#dce2e7}.map iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:900px){.review-grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.menu{display:block}.hero{grid-template-columns:1fr}.visual{height:420px}.stats{grid-template-columns:repeat(2,1fr)}.stats div{border:0}.services{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.heading{display:block}.heading>p{margin-top:18px}.cta{display:block}.ctactions{margin-top:25px}}
+@media(max-width:600px){.review-grid{grid-template-columns:1fr}.rating-summary{align-items:flex-start}.site-header{height:68px}.call{display:none}.hero{padding:45px 20px 25px}.hero h1{font-size:46px}.hero p{font-size:14px}.buttons{flex-direction:column}.buttons .btn{width:100%}.visual{height:380px}.panel{width:235px;height:315px}.grid{margin:30px 0;gap:8px}.grid i{height:42px}.bolt{font-size:180px}.tag.one{left:0;top:55px}.tag.two{right:0;bottom:50px}.stats{padding:22px 20px}.section{padding:70px 20px}.heading h2,.reviewhead h2{font-size:40px}.services{grid-template-columns:1fr}.card{min-height:225px}.dark,.location{padding:65px 25px}.dark h2,.location h2,.cta h2{font-size:40px}.review{padding:28px 20px}.cta{padding:60px 20px}footer{flex-wrap:wrap}footer p{width:100%;order:3;margin:0}}
+.mobile-nav{display:none}
+.rating-summary{display:flex;align-items:center;gap:18px;max-width:700px;margin:0 auto 30px;padding:18px 22px;background:#111a29;color:#fff;border-radius:10px}.rating-number{color:#ffcf00;letter-spacing:3px;font-size:18px}.rating-summary strong,.rating-summary span{display:block}.rating-summary strong{font-size:13px}.rating-summary span{font-size:10px;color:#9da7b4;margin-top:3px}.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.review-card{background:#fff;border:1px solid #e3e6eb;border-radius:11px;padding:23px;min-height:260px;box-shadow:0 8px 25px #10182708;transition:.2s}.review-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #10182712}.review-card-top{display:flex;align-items:center;gap:10px}.review-card-top .avatar{width:38px;height:38px;border-radius:50%;background:#e9edf1;display:grid;place-items:center;font-size:11px;font-weight:800;color:#45505e}.review-card-top strong,.review-card-top span{display:block}.review-card-top strong{font-size:12px}.review-card-top span{font-size:9px;color:#8a929d;margin-top:3px}.review-card-top>b{margin-left:auto;font:700 18px Arial;color:#4285f4}.review-card .stars{font-size:13px;letter-spacing:2px;margin:17px 0 10px}.review-card p{font-size:12px;line-height:1.7;color:#5f6874;margin:0}.review-card small{display:block;margin-top:17px;color:#a0a7b0;font-size:9px}.review-more{text-align:center;margin-top:30px}.map{padding:0!important;background:#dce2e7}.map iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:900px){.open .mobile-nav{display:flex;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:18px 20px;gap:18px;border-bottom:1px solid #ddd}.open .actions{position:absolute;top:270px;left:20px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Electrician","name":"Yigit Elektrotechnik","telephone":"+4917676160647","address":{"@type":"PostalAddress","streetAddress":"Gollierpl. 8","postalCode":"80339","addressLocality":"München","addressRegion":"Bayern","addressCountry":"DE"},"areaServed":["München","Schwanthalerhöhe"]}
+</script>
+</head>
+<body>
+<header class="site-header" id="header">
+<a class="brand" href="#home"><span class="brand-mark">Y</span><span><strong>YIGIT</strong><small>ELEKTROTECHNIK</small></span></a>
+<nav><a href="#services" data-de="Leistungen" data-en="Services">Leistungen</a><a href="#about" data-de="Meisterbetrieb" data-en="Master Electrician">Meisterbetrieb</a><a href="#reviews" data-de="Bewertungen" data-en="Reviews">Bewertungen</a><a href="#contact" data-de="Kontakt" data-en="Contact">Kontakt</a></nav>
+<div class="actions"><button class="lang" id="lang">EN</button><a class="call" href="tel:+4917676160647" data-de="Anrufen" data-en="Call">Anrufen</a></div>
+<button class="menu" id="menu">☰</button>
+<div class="mobile-nav"><a href="#services" data-de="Leistungen" data-en="Services">Leistungen</a><a href="#about" data-de="Meisterbetrieb" data-en="Master Electrician">Meisterbetrieb</a><a href="#reviews" data-de="Bewertungen" data-en="Reviews">Bewertungen</a><a href="#contact" data-de="Kontakt" data-en="Contact">Kontakt</a></div>
+</header>
+
+<main id="home">
+<section class="hero"><div class="hero-copy">
+<div class="eyebrow"><i></i><span data-de="Meisterbetrieb in München" data-en="Master electrician in Munich">Meisterbetrieb in München</span></div>
+<h1 data-de="Elektrik, auf die Sie sich <em>verlassen</em> können." data-en="Electrical work you can <em>rely</em> on.">Elektrik, auf die Sie sich <em>verlassen</em> können.</h1>
+<p data-de="Yigit Elektrotechnik steht für saubere Elektroinstallationen, zuverlässige Reparaturen und moderne Lösungen – in München und rund um die Schwanthalerhöhe." data-en="Yigit Elektrotechnik delivers clean electrical installations, reliable repairs and modern solutions in Munich and around Schwanthalerhöhe.">Yigit Elektrotechnik steht für saubere Elektroinstallationen, zuverlässige Reparaturen und moderne Lösungen – in München und rund um die Schwanthalerhöhe.</p>
+<div class="buttons"><a class="btn primary" href="tel:+4917676160647">↗ <span data-de="Jetzt anrufen" data-en="Call now">Jetzt anrufen</span></a><a class="btn whatsapp" href="https://wa.me/4917676160647?text=Hallo%20Yigit%20Elektrotechnik%2C%20ich%20habe%20eine%20Anfrage." target="_blank">◉ WhatsApp</a></div>
+<div class="trust"><div><b>✓</b><span data-de="Meisterbetrieb" data-en="Master electrician">Meisterbetrieb</span></div><div><b>✓</b><span data-de="Saubere Arbeit" data-en="Quality work">Saubere Arbeit</span></div><div><b>✓</b><span data-de="München vor Ort" data-en="Local in Munich">München vor Ort</span></div></div>
+</div>
+<div class="visual"><div class="glow"></div><div class="bolt">ϟ</div><div class="panel"><div class="paneltop"><span>ELEKTRO</span><span class="dot"></span></div><div class="grid"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="panelbottom"><span>POWER</span><strong>230V</strong></div></div><div class="tag one">⚡ <span data-de="Sicher & professionell" data-en="Safe & professional">Sicher & professionell</span></div><div class="tag two">⌁ <span data-de="Elektroinstallation" data-en="Electrical installation">Elektroinstallation</span></div></div>
+</section>
+
+<section class="stats"><div><strong>01</strong><span data-de="Persönliche Beratung" data-en="Personal consultation">Persönliche Beratung</span></div><div><strong>02</strong><span data-de="Fachgerechte Ausführung" data-en="Professional execution">Fachgerechte Ausführung</span></div><div><strong>03</strong><span data-de="Zuverlässiger Service" data-en="Reliable service">Zuverlässiger Service</span></div><div><strong>04</strong><span data-de="Direkter Kontakt" data-en="Direct contact">Direkter Kontakt</span></div></section>
+
+<section class="section" id="services"><div class="heading"><div><div class="eyebrow"><i></i><span data-de="Unsere Leistungen" data-en="Our services">Unsere Leistungen</span></div><h2 data-de="Alles rund um <em>Elektro.</em>" data-en="Everything electrical, <em>done right.</em>">Alles rund um <em>Elektro.</em></h2></div><p data-de="Von der kleinen Reparatur bis zur kompletten Elektroinstallation – wir kümmern uns fachgerecht und zuverlässig um Ihre elektrische Anlage." data-en="From small repairs to complete electrical installations, we handle your electrical work professionally and reliably.">Von der kleinen Reparatur bis zur kompletten Elektroinstallation – wir kümmern uns fachgerecht und zuverlässig um Ihre elektrische Anlage.</p></div>
+<div class="services">
+<article class="card featured"><span class="num">01</span><div class="icon">⌁</div><h3 data-de="Elektroinstallation" data-en="Electrical installation">Elektroinstallation</h3><p data-de="Neuinstallation und fachgerechte Erweiterung elektrischer Anlagen." data-en="New installations and professional upgrades of electrical systems.">Neuinstallation und fachgerechte Erweiterung elektrischer Anlagen.</p><a href="#contact" data-de="Anfrage stellen →" data-en="Request service →">Anfrage stellen →</a></article>
+<article class="card"><span class="num">02</span><div class="icon">▦</div><h3 data-de="Allgemeine Reparaturen" data-en="General repairs">Allgemeine Reparaturen</h3><p data-de="Fehler suchen, beheben und elektrische Komponenten zuverlässig reparieren." data-en="Troubleshooting and reliable repair of electrical components.">Fehler suchen, beheben und elektrische Komponenten zuverlässig reparieren.</p><a href="#contact">Anfrage stellen →</a></article>
+<article class="card"><span class="num">03</span><div class="icon">◫</div><h3 data-de="Schaltschrank" data-en="Electrical panel">Schaltschrank</h3><p data-de="Austausch oder Modernisierung von Elektroverteilungen und Schalttafeln." data-en="Replacement or upgrading of electrical panels and distribution boards.">Austausch oder Modernisierung von Elektroverteilungen und Schalttafeln.</p><a href="#contact">Anfrage stellen →</a></article>
+<article class="card"><span class="num">04</span><div class="icon">✦</div><h3 data-de="Beleuchtung" data-en="Lighting">Beleuchtung</h3><p data-de="Außenbeleuchtung und Montage von Leuchten – funktional und modern." data-en="Outdoor lighting and fixture installation – functional and modern.">Außenbeleuchtung und Montage von Leuchten – funktional und modern.</p><a href="#contact">Anfrage stellen →</a></article>
+<article class="card"><span class="num">05</span><div class="icon">⊞</div><h3 data-de="Steckdosen & Schalter" data-en="Sockets & switches">Steckdosen & Schalter</h3><p data-de="Installation, Reparatur und Versetzung von Steckdosen und Schaltern." data-en="Installation, repair and relocation of sockets and switches.">Installation, Reparatur und Versetzung von Steckdosen und Schaltern.</p><a href="#contact">Anfrage stellen →</a></article>
+<article class="card"><span class="num">06</span><div class="icon">⌂</div><h3 data-de="Sanierung & Erdung" data-en="Remodelling & grounding">Sanierung & Erdung</h3><p data-de="Elektrische Sanierungen und fachgerechte Installation von Erdungsleitungen." data-en="Electrical remodelling and professional grounding installation.">Elektrische Sanierungen und fachgerechte Installation von Erdungsleitungen.</p><a href="#contact">Anfrage stellen →</a></article>
+</div></section>
+
+<section class="split" id="about"><div class="dark"><div class="eyebrow" style="color:#aab2bd"><i></i><span data-de="Warum Yigit Elektrotechnik?" data-en="Why Yigit Elektrotechnik?">Warum Yigit Elektrotechnik?</span></div><h2 data-de="Professionelle Arbeit.<br><em>Persönlicher Service.</em>" data-en="Professional work.<br><em>Personal service.</em>">Professionelle Arbeit.<br><em>Persönlicher Service.</em></h2><p data-de="Als Meisterbetrieb legen wir Wert auf eine saubere Ausführung, klare Kommunikation und Lösungen, die langfristig funktionieren." data-en="As a master electrician, we focus on clean workmanship, clear communication and solutions built to last.">Als Meisterbetrieb legen wir Wert auf eine saubere Ausführung, klare Kommunikation und Lösungen, die langfristig funktionieren.</p><div class="checks"><div><b>✓</b> <span data-de="Fachgerechte Elektroarbeiten" data-en="Professional electrical work">Fachgerechte Elektroarbeiten</span></div><div><b>✓</b> <span data-de="Persönlicher Ansprechpartner" data-en="Direct personal contact">Persönlicher Ansprechpartner</span></div><div><b>✓</b> <span data-de="Lösungen für Privat & Gewerbe" data-en="Solutions for homes & businesses">Lösungen für Privat & Gewerbe</span></div></div></div>
+<div class="location"><div class="eyebrow"><i></i><span data-de="Vor Ort in München" data-en="Local in Munich">Vor Ort in München</span></div><h2 data-de="Schwanthalerhöhe<br>und Umgebung." data-en="Schwanthalerhöhe<br>and nearby areas.">Schwanthalerhöhe<br>und Umgebung.</h2><p>Gollierpl. 8<br>80339 München-Schwanthalerhöhe<br>Deutschland</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Gollierpl.+8%2C+80339+M%C3%BCnchen" target="_blank" data-de="Route auf Google Maps öffnen ↗" data-en="Open route in Google Maps ↗">Route auf Google Maps öffnen ↗</a><div class="map">
+<iframe
+  title="Yigit Elektrotechnik – Gollierplatz 8 München"
+  src="https://www.google.com/maps?q=Gollierpl.%208%2C%2080339%20M%C3%BCnchen%2C%20Germany&output=embed"
+  loading="lazy"
+  referrerpolicy="no-referrer-when-downgrade"
+  allowfullscreen></iframe>
+</div></div></section>
+
+<section class="section reviews" id="reviews">
+<div class="reviewhead">
+  <div>
+    <div class="eyebrow"><i></i><span data-de="Google Bewertungen" data-en="Google reviews">Google Bewertungen</span></div>
+    <h2 data-de="Vertrauen, das <em>weiterhilft.</em>" data-en="Trust that <em>speaks for itself.</em>">Vertrauen, das <em>weiterhilft.</em></h2>
+  </div>
+  <a class="google" href="https://www.google.com/maps/search/?api=1&query=Yigit+Elektrotechnik+Gollierpl.+8+80339+München" target="_blank" rel="noopener" data-de="Alle Bewertungen ansehen ↗" data-en="View all reviews ↗">Alle Bewertungen ansehen ↗</a>
+</div>
+
+<div class="rating-summary">
+  <div class="rating-number">★★★★★</div>
+  <div><strong data-de="Kundenstimmen von Google" data-en="Customer reviews from Google">Kundenstimmen von Google</strong><span data-de="Auszüge aus echten Bewertungen" data-en="Selected excerpts from real reviews">Auszüge aus echten Bewertungen</span></div>
+</div>
+
+<div class="review-grid">
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">RD</div><div><strong>Rene Dorfeld</strong><span>4 months ago · Local Guide</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Mr. Yigit completely replaced the lighting in the FTM-Schwabing e.V. clubhouse (using energy-efficient and low-maintenance LED lights). The work was carried out very quickly and professionally. We are absolutely satisfied and wholeheartedly recommend this company. Thank you!</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">AB</div><div><strong>Alex Bauer</strong><span>7 months ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Mr. Yigit renovated the electrical system in my apartment. The work was carried out extremely cleanly, professionally, and reliably. The communication was particularly noteworthy; he kept me fully informed of the progress at all times.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">SB</div><div><strong>Stern Berg</strong><span>a year ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>If you need an electrician, go with Yigit Elektrotechnik! Mr. Yigit not only arrived on time, but was also incredibly competent. My smart meter was installed faster than I could say it.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">AS</div><div><strong>Alexander Spiegl</strong><span>a year ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Mr. Yigit is very reliable and extremely knowledgeable. A true professional! I greatly appreciate his advice and his work. The electrical installations he carried out for us are of high quality, and his consultation was also very helpful. I can highly recommend him and would hire him again without hesitation!</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">N</div><div><strong>Nico</strong><span>10 months ago · Local Guide</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>I can fully confirm all previous reviews and would recommend Mr. Yigit to anyone. He is not only reliable, competent, fast, and affordable, but also very friendly and trustworthy. I am very satisfied with the work he did, which was truly not easy. For me, there is only one electrician I'll ever use.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">D</div><div><strong>Diana</strong><span>2 years ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Absolutely satisfied! Mr. Yigit was always punctual, provided thorough and understandable advice, carried out all work very competently and quickly, and was always available. I would hire him again without hesitation and can highly recommend him.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">TS</div><div><strong>Thomas S.</strong><span>2 years ago · Local Guide</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Mr. Yigit installed and connected a ceiling light with a ceiling fan for me. Mr. Yigit is a very nice and reliable electrician, and he works very precisely and cleanly.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">AA</div><div><strong>Anja A.</strong><span>3 years ago · Local Guide</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>I can wholeheartedly recommend Mr. Yigit. From the initial contact to the completion of the work, everything was handled with the utmost professionalism, punctuality, and friendliness. The pricing is also transparent and fair. My next project will definitely be with Mr. Yigit again.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">SO</div><div><strong>Sony Osti</strong><span>4 years ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>I can highly recommend Mr. Yigit; he completely rewired our apartment. He was always punctual, reliable, and offered good value for money. He knows his stuff. He works cleanly and is attentive to customer requests. Thank you very much, we would gladly use his services again.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">BL</div><div><strong>Benedict Lang</strong><span>4 years ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Very reliable, and above all, fast and professional service! Excellent advice beforehand. We would gladly work with Hakan Yigit again if we need electrical work in the future. In addition, very fair prices and straightforward processing.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">SF</div><div><strong>S F</strong><span>a year ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>I am very satisfied! The work was done cleanly and quickly. I can definitely recommend Mr. Yigit!</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">SK</div><div><strong>Susanne Kussmaul</strong><span>4 years ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>I appreciated Hakan Yigit's competent service. The consultation and execution were quick and offered good value for money.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">HR</div><div><strong>H Rie</strong><span>5 years ago · Local Guide</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Punctual, friendly, flexible, competent! Mr. Yigit is highly recommended.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">BW</div><div><strong>Berthold Witzens</strong><span>2 years ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Friendly demeanor and competent advice, as well as reliable execution of the agreed-upon work.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">AK</div><div><strong>Anne Kamitz</strong><span>a year ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Friendly, professional, fast, always a pleasure!</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">H</div><div><strong>Hanno</strong><span>2 years ago · Local Guide</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>A very pleasant craftsman, competent, uncomplicated and all at a fair price.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">FA</div><div><strong>Freddy Amann</strong><span>5 years ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Fast, punctual, reliable. Would gladly use again.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">CM</div><div><strong>citylog Muc</strong><span>a year ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Reliable, punctual, top staff.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">SD</div><div><strong>Serkan Dourmous</strong><span>4 years ago · Local Guide</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Excellent work, very reliable and professional!</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">LH</div><div><strong>Liridon Hasani</strong><span>a year ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Thank you for your spontaneous and quick help.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">SS</div><div><strong>Saeed Saboori</strong><span>5 years ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Helped us with home network setup.</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">LP</div><div><strong>lolly pop</strong><span>5 years ago</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>Punctual and reliable!</p>
+    <small>Google Review · English translation</small>
+  </article>
+
+  <article class="review-card">
+    <div class="review-card-top"><div class="avatar">IG</div><div><strong>Ilse Grim</strong><span>a month ago · Local Guide</span></div><b>G</b></div>
+    <div class="stars">★★★★★</div>
+    <p>We had a broken stove, and according to customer service, the problem was with the electrical wiring behind it. Mr. Yigit came by very quickly and was able to immediately pinpoint the cause of the problem.</p>
+    <small>Google Review · English translation</small>
+  </article>
+</div>
+
+<div class="review-more">
+  <a class="btn primary" href="https://www.google.com/maps/search/?api=1&query=Yigit+Elektrotechnik+Gollierpl.+8+80339+München" target="_blank" rel="noopener" data-de="Alle Google Bewertungen ansehen ↗" data-en="View all Google reviews ↗">Alle Google Bewertungen ansehen ↗</a>
+</div>
+</section>
+
+<section class="cta" id="contact"><div><div class="eyebrow"><i></i><span data-de="Direkter Kontakt" data-en="Direct contact">Direkter Kontakt</span></div><h2 data-de="Sie brauchen einen <em>Elektriker?</em>" data-en="Need an <em>electrician?</em>">Sie brauchen einen <em>Elektriker?</em></h2><p data-de="Beschreiben Sie kurz Ihr Anliegen. Rufen Sie an oder schreiben Sie uns direkt per WhatsApp." data-en="Tell us briefly what you need. Call us or contact us directly via WhatsApp.">Beschreiben Sie kurz Ihr Anliegen. Rufen Sie an oder schreiben Sie uns direkt per WhatsApp.</p></div><div class="ctactions"><a class="btn primary" href="tel:+4917676160647">+49 176 76106647</a><a class="btn whatsapp" href="https://wa.me/4917676160647?text=Hallo%20Yigit%20Elektrotechnik%2C%20ich%20habe%20eine%20Anfrage." target="_blank">WhatsApp ↗</a></div></section>
+</main>
+<footer><div class="brand"><span class="brand-mark">Y</span><span><strong>YIGIT</strong><small>ELEKTROTECHNIK</small></span></div><p>Gollierpl. 8 · 80339 München · +49 176 76106647</p><a href="#home">↑</a></footer>
+
+<script>
+const langBtn=document.getElementById('lang'),header=document.getElementById('header'),menu=document.getElementById('menu');
+let language='de';
+langBtn.onclick=()=>{language=language==='de'?'en':'de';document.documentElement.lang=language;langBtn.textContent=language==='de'?'EN':'DE';document.querySelectorAll('[data-de]').forEach(e=>e.innerHTML=e.dataset[language]);document.title=language==='de'?'Yigit Elektrotechnik | Elektriker München':'Yigit Elektrotechnik | Electrician Munich'};
+menu.onclick=()=>header.classList.toggle('open');
+document.querySelectorAll('.mobile-nav a').forEach(a=>a.onclick=()=>header.classList.remove('open'));
+</script>
+</body>
+</html>
